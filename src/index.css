@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #06070a;
+    color: #e6e1d6;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    touch-action: none;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-text-shadow {
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9), 0 0 2px rgba(0, 0, 0, 1);
+}
+
+.horror-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.horror-scroll::-webkit-scrollbar-track {
+  background: rgba(12, 14, 18, 0.7);
+}
+.horror-scroll::-webkit-scrollbar-thumb {
+  background: rgba(168, 48, 48, 0.55);
+  border-radius: 3px;
+}

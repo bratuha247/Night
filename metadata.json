@@ -1,0 +1,6 @@
+{
+  "name": "DARK NIGHT: THE LAST SURVIVOR",
+  "description": "A 3D first-person horror survival game set across an abandoned mansion, underground basement, dark forest, old village, and secret laboratory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
